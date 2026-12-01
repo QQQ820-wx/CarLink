@@ -1,4 +1,4 @@
 platform :ios, '14.0'
 target 'CarLink' do
-  pod 'GCDWebServer'
+  pod 'Swifter', '~> 2.5.0'
 end
