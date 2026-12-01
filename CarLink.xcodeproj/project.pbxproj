@@ -139,6 +139,7 @@
 		212119FA2D88400D00123456 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = "";
@@ -146,6 +147,8 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.learn.carlink;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
+SWIFT_OBJC_BRIDGING_HEADER = "CarLink-Bridging-Header.h";
+
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
@@ -153,6 +156,7 @@
 		212119FB2D88400D00123456 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = "";
@@ -160,6 +164,8 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.learn.carlink;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
+SWIFT_OBJC_BRIDGING_HEADER = "CarLink-Bridging-Header.h";
+
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
