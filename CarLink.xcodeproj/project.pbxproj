@@ -47,6 +47,7 @@
 				212119E92D88400D00123456 /* ViewController.swift */,
 				212119EB2D88400D00123456 /* LocalWebServer.swift */,
 				212119ED2D88400D00123456 /* Info.plist */,
+212119F72D88400D00123456 /* CarLink-Bridging-Header.h */,
 			);
 			path = CarLink;
 			sourceTree = "<group>";
