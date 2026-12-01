@@ -1,25 +1,21 @@
 import Foundation
-import GCDWebServer
+import Swifter
 
 class LocalWebServer {
     static let shared = LocalWebServer()
-    private var server: GCDWebServer?
+    private var server: HttpServer?
     
     func startServer() -> String? {
         guard server == nil else { return getServerUrl() }
-        server = GCDWebServer()
+        server = HttpServer()
         
-        server?.addHandler(forMethod: "GET", path: "/", request: GCDWebServerRequest.self, handlerBlock: { _ in
+        server?["/"] = { _ in
             let html = self.carPlayHTML()
-            return GCDWebServerDataResponse(html: html, contentType: "text/html;charset=utf-8")
-        })
+            return HttpResponse.ok(.html(html))
+        }
         
-        let opts: [GCDWebServerOption: Any] = [
-            .port: 8080,
-            .bindToLocalHost: false
-        ]
         do {
-            try server!.start(options: opts)
+            try server!.start(8080, forceIPv4: true)
             return getServerUrl()
         } catch {
             print("服务启动失败：\(error)")
