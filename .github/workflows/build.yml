@@ -1,4 +1,9 @@
 name: Build CarLink IPA
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 on:
   push:
     branches: [ main ]
@@ -19,7 +24,7 @@ jobs:
       - name: Install CocoaPods
         run: |
           sudo gem install cocoapods
-          pod install
+          pod install --repo-update
 
       - name: Archive
         env:
