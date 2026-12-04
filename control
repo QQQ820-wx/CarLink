@@ -1,0 +1,9 @@
+Package: com.pengtouch.alipay
+Name: PengTouch
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: PengTouch
+Author: PengTouch
+Description: iOS 14 支付宝「碰一下」App Clip 版本伪装补丁。注入支付宝可伪装系统版本并尝试改写本地轻 App 的 MinimumOSVersion；另含系统级 App Clip 绕过 dylib（需可注入 SpringBoard 的越狱环境）。
+Section: Tweaks
+Depends: firmware (>= 14.0)
